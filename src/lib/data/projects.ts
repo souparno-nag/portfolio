@@ -34,13 +34,6 @@ export const projects: Project[] = [
 		repo: 'https://github.com/souparno-nag/AI_Assessment_Creator'
 	},
 	{
-		callNumber: '340.0285 LEG',
-		kicker: 'LangChain · LangGraph · Gemini 2.5 Flash',
-		title: 'Legal AI Assistant',
-		body: 'RAG over legal documents with persistent conversation state. Multi-level summarization through LangGraph state management gives expert, moderate and beginner readings of the same contract; token-aware PDF handling for long documents.',
-		repo: 'https://github.com/souparno-nag/GoogleAI_Legalbot'
-	},
-	{
 		callNumber: '005.74 UNI',
 		kicker: 'Kafka · Spark · Snowflake · Airflow',
 		title: 'Unified Data Platform',
@@ -67,12 +60,5 @@ export const projects: Project[] = [
 		title: 'CreditPulse',
 		body: 'Credit default prediction across 150K+ loan records, with SQL feature engineering in Postgres and SHAP explainability turning model output into something a risk committee can read. Adds a duration and convexity module for ±100bps rate shocks.',
 		repo: 'https://github.com/souparno-nag/CreditPulse'
-	},
-	{
-		callNumber: '384.5 VON',
-		kicker: 'Node.js · Express · MongoDB · Rasa',
-		title: 'VonageConnect',
-		body: 'A webhook system carrying SMS and WhatsApp through the Vonage Messages API, with UUID message tracking, dual authentication modes and real-time status across channels. A separate Rasa component handles NLU-driven conversation.',
-		repo: 'https://github.com/souparno-nag/multi-channel-customer-service-bot'
 	}
 ];
